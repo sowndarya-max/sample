@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.emoji {
+  width: 100px;
+  height: 100px;
+  background: yellow;
+  border-radius: 50%;
+  position: relative;
+}
+.eye {
+  width: 10px;
+  height: 10px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 30px;
+}
+.eye.left { left: 25px; }
+.eye.right { right: 25px; }
+
+.mouth {
+  width: 50px;
+  height: 25px;
+  border-bottom: 5px solid black;
+  border-radius: 0 0 50px 50px;
+  position: absolute;
+  bottom: 20px;
+  left: 25px;
+}
+</style>
+</head>
+<body>
+
+<div class="emoji">
+  <div class="eye left"></div>
+  <div class="eye right"></div>
+  <div class="mouth"></div>
+</div>
+
+</body>
+</html>
